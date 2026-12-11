@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Навчальний сайт про життя, творчість і мистецьку спадщину Тараса Григоровича Шевченка.">
+<title>Тарас Шевченко — життя і творчість</title>
+<style>
+:root{--ink:#202b2b;--muted:#65706c;--cream:#f5f0e6;--paper:#fffdf8;--gold:#c49a45;--green:#31483e;--line:#e6dece}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7}
+a{color:#315c4a}
+.hero{min-height:560px;background:linear-gradient(90deg,rgba(20,32,29,.88),rgba(20,32,29,.34)),url('https://commons.wikimedia.org/wiki/Special:FilePath/Портрет_Тараса_Шевченка.jpg?width=1400') center 28%/cover no-repeat;display:flex;align-items:center;color:#fff;padding:70px max(7vw,24px)}
+.hero-inner{max-width:760px}.eyebrow{text-transform:uppercase;letter-spacing:4px;color:#e6c77f;font:600 12px Arial,sans-serif}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin:18px 0}.hero p{font-size:20px;max-width:620px;color:#f1eee6}
+.hero .dates{font:600 15px Arial,sans-serif;letter-spacing:2px;color:#e6c77f}
+nav{position:sticky;top:0;z-index:5;background:rgba(255,253,248,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px}
+nav a{text-decoration:none;color:var(--green);font:600 13px Arial,sans-serif;padding:8px 12px;border-radius:20px}
+nav a:hover{background:#eee5d5}
+main{max-width:1080px;margin:auto;padding:34px 22px}
+section{padding:38px 0;border-bottom:1px solid var(--line);scroll-margin-top:75px}
+.kicker{font:700 11px Arial,sans-serif;text-transform:uppercase;letter-spacing:3px;color:var(--gold)}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0 22px;color:var(--green)}
+h3{color:var(--green);font-size:22px;margin:0 0 8px}
+.intro{font-size:19px;max-width:850px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.portrait{width:100%;max-height:480px;object-fit:cover;object-position:center 20%;border:9px solid var(--paper);box-shadow:0 12px 32px #24352b22}
+.factgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.fact{background:var(--paper);padding:18px;border-top:3px solid var(--gold)}
+.fact strong{display:block;font:700 23px Arial,sans-serif;color:var(--green)}
+.fact span{font-size:14px;color:var(--muted)}
+.timeline{border-left:2px solid var(--gold);margin:25px 0 0 8px;padding-left:24px}
+.event{position:relative;margin:0 0 24px}.event:before{content:"";position:absolute;width:11px;height:11px;background:var(--gold);border-radius:50%;left:-31px;top:9px}
+.year{font:700 14px Arial,sans-serif;letter-spacing:1px;color:#9a742d}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--paper);padding:22px;border:1px solid var(--line);min-height:190px}
+.card .num{font:700 28px Arial,sans-serif;color:var(--gold)}
+.card p{margin-bottom:0;color:var(--muted)}
+.quote{margin:25px 0;padding:25px 30px;background:var(--green);color:#fff;font-size:23px;font-style:italic}
+.quote small{display:block;font:12px Arial,sans-serif;color:#e6c77f;margin-top:12px}
+.worklist{columns:2;column-gap:50px;padding-left:20px}
+.worklist li{break-inside:avoid;margin:0 0 10px}
+.sources{font:14px Arial,sans-serif;line-height:1.8}.sources li{margin-bottom:8px}
+footer{background:var(--green);color:#f7f1e5;text-align:center;padding:28px 20px;font:13px Arial,sans-serif}
+@media(max-width:720px){.hero{min-height:490px}.two{grid-template-columns:1fr}.factgrid,.cards{grid-template-columns:1fr}.worklist{columns:1}nav{gap:2px}nav a{font-size:12px;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">Видатні постаті України</div>
+  <h1>Тарас<br>Шевченко</h1>
+  <p>Поет, художник і мислитель, чия творчість стала важливою частиною української культури та національної пам’яті.</p>
+  <div class="dates">1814 — 1861</div>
+ </div>
+</header>
+<nav>
+ <a href="#about">Про нього</a><a href="#life">Біографія</a><a href="#works">Творчість</a><a href="#artist">Художник</a><a href="#legacy">Спадщина</a><a href="#sources">Джерела</a>
+</nav>
+<main>
+<section id="about">
+ <div class="two">
+  <div>
+   <div class="kicker">Коротко про постать</div>
+   <h2>Кобзар українського народу</h2>
+   <p class="intro">Тарас Григорович Шевченко (9 березня 1814 — 10 березня 1861) — український поет, прозаїк, драматург, художник і громадський діяч.</p>
+   <p>Його твори розповідають про долю України, прагнення людей до волі, людську гідність, любов до рідної землі та пам’ять про минуле. Шевченко писав українською мовою й водночас був талановитим майстром образотворчого мистецтва.</p>
+   <div class="factgrid">
+    <div class="fact"><strong>1814</strong><span>рік народження</span></div>
+    <div class="fact"><strong>1840</strong><span>перше видання «Кобзаря»</span></div>
+    <div class="fact"><strong>1861</strong><span>рік смерті</span></div>
+   </div>
+  </div>
+  <img class="portrait" src="https://commons.wikimedia.org/wiki/Special:FilePath/Портрет_Тараса_Шевченка.jpg?width=900" alt="Портрет Тараса Шевченка">
+ </div>
+</section>
+
+<section id="life">
+ <div class="kicker">Життєвий шлях</div><h2>Основні події біографії</h2>
+ <p>Шлях Шевченка був непростим: він народився в родині кріпаків, рано залишився сиротою, здобув волю завдяки підтримці митців і згодом став одним із найвідоміших діячів української культури.</p>
+ <div class="timeline">
+  <div class="event"><div class="year">9 БЕРЕЗНЯ 1814</div><h3>Народження</h3><p>Народився в селі Моринці на Черкащині в родині селян-кріпаків Григорія та Катерини Шевченків. Дитинство минуло переважно в селі Кирилівка.</p></div>
+  <div class="event"><div class="year">1823–1825</div><h3>Ранні втрати</h3><p>У дитячі роки Тарас утратив матір, а згодом і батька. Він рано пізнав важку працю та нестатки.</p></div>
+  <div class="event"><div class="year">1831–1838</div><h3>Навчання малярству та викуп із кріпацтва</h3><p>У Петербурзі навчався малювати. Завдяки допомозі художників і діячів культури у 1838 році його викупили з кріпацтва.</p></div>
+  <div class="event"><div class="year">1840</div><h3>Вихід «Кобзаря»</h3><p>У Петербурзі вийшла перша збірка поезій «Кобзар», яка принесла авторові широке визнання.</p></div>
+  <div class="event"><div class="year">1847–1857</div><h3>Заслання</h3><p>За участь у Кирило-Мефодіївському братстві Шевченка заарештували й відправили на військову службу в заслання. Йому заборонили писати й малювати.</p></div>
+  <div class="event"><div class="year">1857–1861</div><h3>Останні роки</h3><p>Після звільнення повернувся до творчої праці. У 1860 році отримав звання академіка гравюри. Помер у Петербурзі 10 березня 1861 року.</p></div>
+ </div>
+</section>
+
+<section id="works">
+ <div class="kicker">Літературна спадщина</div><h2>Відомі твори</h2>
+ <p>Центральне місце в літературній спадщині Шевченка посідає поезія. У його творах звучать теми свободи, справедливості, історії, рідної мови та любові до України.</p>
+ <div class="cards">
+  <article class="card"><div class="num">01</div><h3>«Кобзар»</h3><p>Збірка поезій, перше видання якої побачило світ у 1840 році. Стала однією з найважливіших книжок української літератури.</p></article>
+  <article class="card"><div class="num">02</div><h3>«Гайдамаки»</h3><p>Історична поема, присвячена подіям Коліївщини та боротьбі гайдамаків.</p></article>
+  <article class="card"><div class="num">03</div><h3>«Катерина»</h3><p>Поема про долю української дівчини, людську гідність і трагічні наслідки зради.</p></article>
+  <article class="card"><div class="num">04</div><h3>«Кавказ»</h3><p>Поема, у якій автор засуджує гноблення та прославляє прагнення народів до свободи.</p></article>
+  <article class="card"><div class="num">05</div><h3>«Сон»</h3><p>Сатирична поема, у якій Шевченко критикує самодержавство та суспільну несправедливість.</p></article>
+  <article class="card"><div class="num">06</div><h3>«Заповіт»</h3><p>Один із найвідоміших віршів поета, написаний у 1845 році.</p></article>
+ </div>
+</section>
+
+<section id="artist">
+ <div class="kicker">Образотворче мистецтво</div><h2>Шевченко — талановитий художник</h2>
+ <div class="two">
+  <div><p>Тарас Шевченко був не лише поетом, а й професійним художником. Він працював у живописі, портреті, графіці та гравюрі. Навчався в Петербурзькій академії мистецтв у Карла Брюллова.</p>
+  <p>Серед його мистецьких робіт — автопортрети, портрети сучасників, пейзажі та зображення історичних і побутових сцен. У 1860 році Шевченко отримав звання академіка гравюри.</p></div>
+  <img class="portrait" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taras_Shevchenko_selfportrait_oil_1840.jpg?width=850" alt="Автопортрет Тараса Шевченка">
+ </div>
+</section>
+
+<section id="legacy">
+ <div class="kicker">Значення для України</div><h2>Чому його пам’ятають?</h2>
+ <p class="intro">Тарас Шевченко став символом української літератури, культури та прагнення до свободи.</p>
+ <ul>
+  <li>Збагатив українську літературу та утвердив значення української мови.</li>
+  <li>У своїх творах порушував питання волі, людської гідності й соціальної справедливості.</li>
+  <li>Залишив велику мистецьку спадщину — живописні та графічні роботи.</li>
+  <li>Його ім’ям названо вулиці, навчальні заклади, музеї та пам’ятники в Україні й за її межами.</li>
+ </ul>
+ <div class="quote">«Учітесь, читайте, і чужому научайтесь, й свого не цурайтесь.»<small>Тарас Шевченко, «І мертвим, і живим, і ненарожденним…»</small></div>
+</section>
+
+<section id="sources">
+ <div class="kicker">Використані матеріали</div><h2>Джерела інформації</h2>
+ <ol class="sources">
+  <li><a href="https://old.uinp.gov.ua/publication/shevchenko-taras-grigorovich" target="_blank" rel="noopener">Український інститут національної пам’яті — Тарас Шевченко</a></li>
+  <li><a href="https://www.nbuv.gov.ua/node/1879" target="_blank" rel="noopener">Національна бібліотека України імені В. І. Вернадського — біографія</a></li>
+  <li><a href="https://vue.gov.ua/Шевченко,_Тарас_Григорович" target="_blank" rel="noopener">Велика українська енциклопедія — Тарас Шевченко</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Портрет_Тараса_Шевченка.jpg" target="_blank" rel="noopener">Wikimedia Commons — портрет Тараса Шевченка</a></li>
+  <li><a href="https://commons.wikimedia.org/wiki/File:Taras_Shevchenko_selfportrait_oil_1840.jpg" target="_blank" rel="noopener">Wikimedia Commons — автопортрет, 1840–1841</a></li>
+ </ol>
+</section>
+</main>
+<footer>Навчальний інформаційний сайт «Тарас Шевченко — життя і творчість» · 2026</footer>
+</body>
+</html>
